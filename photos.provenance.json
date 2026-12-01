@@ -1,0 +1,456 @@
+{
+  "about": "Provenance of every bundled photograph of pool-spa-company-lido-lanes: real stock photographs from Pexels, each checked on its page (photographer, licence) and in the frame used (no recognisable people, brands, signage or house numbers). Originals are kept unchanged in the collection's git-ignored masters/pool-spa-company-lido-lanes/ folder; sha256 identifies each. Retouching is non-generative only. No photograph here is AI-generated.",
+  "recordedAt": "2026-11-28",
+  "originals": [
+    {
+      "master": "pexels-8839767.jpg",
+      "source": "pexels",
+      "pexelsId": 8839767,
+      "page": "https://www.pexels.com/photo/top-view-of-a-swimming-pool-with-blue-water-8839767/",
+      "photographer": "Mau Torres V",
+      "photographerProfile": "https://www.pexels.com/@mauroignaciotorres/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/8839767/pexels-photo-8839767.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 6000,
+      "height": 8000,
+      "sha256": "737c0a050d225c175a0b83d5eb2918eed58714627384174d481cfab1b8c02340",
+      "generated": false,
+      "uses": [
+        {
+          "id": "hero-pool",
+          "crop": {
+            "left": 300,
+            "top": 650,
+            "width": 7200,
+            "height": 4500
+          },
+          "retouch": [],
+          "alt": "A rectangular garden pool seen from directly above: clear turquoise water, a concrete edge with a steel ladder, gravel beds of grasses and a timber footbridge."
+        },
+        {
+          "id": "hero-pool-tall",
+          "crop": {
+            "left": 250,
+            "top": 1700,
+            "width": 4900,
+            "height": 6125
+          },
+          "retouch": [],
+          "alt": "A rectangular garden pool seen from directly above: clear turquoise water, a concrete edge with a steel ladder, gravel beds of grasses and a timber footbridge."
+        }
+      ]
+    },
+    {
+      "master": "pexels-18374072.jpg",
+      "source": "pexels",
+      "pexelsId": 18374072,
+      "page": "https://www.pexels.com/photo/close-up-of-blue-water-surface-in-a-swimming-pool-18374072/",
+      "photographer": "Vera Emilie",
+      "photographerProfile": "https://www.pexels.com/@aloevera/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/18374072/pexels-photo-18374072.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 4914,
+      "height": 3270,
+      "sha256": "c131258b0158499079c3b2ab1f41cbfed4a3dc2a73d9489ae18920e0974d1218",
+      "generated": false,
+      "uses": [
+        {
+          "id": "water",
+          "crop": null,
+          "retouch": [],
+          "alt": "Sunlight rippling across the blue tiled floor of a pool."
+        }
+      ]
+    },
+    {
+      "master": "pexels-261185.jpg",
+      "source": "pexels",
+      "pexelsId": 261185,
+      "page": "https://www.pexels.com/photo/close-up-photo-of-swimming-rope-261185/",
+      "photographer": "Pixabay",
+      "photographerProfile": "https://www.pexels.com/@pixabay/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/261185/pexels-photo-261185.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 3702,
+      "height": 2082,
+      "sha256": "323e0e97bc674634309474d29ea3e2e51a41a69d3c73c9e649b1452c2b4af480",
+      "generated": false,
+      "uses": [
+        {
+          "id": "rope",
+          "crop": {
+            "left": 0,
+            "top": 760,
+            "width": 3702,
+            "height": 1322
+          },
+          "retouch": [],
+          "alt": "A red lane rope stretched along an outdoor pool, with dark lane lines and their T-shaped ends on the tiled floor."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6032280.jpg",
+      "source": "pexels",
+      "pexelsId": 6032280,
+      "page": "https://www.pexels.com/photo/exterior-of-residential-mansion-with-terrace-6032280/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6032280/pexels-photo-6032280.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 7143,
+      "height": 4779,
+      "sha256": "468c240aee097dc8e3269ced6dc4fafbf7b21a504120a192d06d8e0ab24e82a8",
+      "generated": false,
+      "uses": [
+        {
+          "id": "svc-outdoor",
+          "crop": {
+            "left": 0,
+            "top": 300,
+            "width": 6620,
+            "height": 4479
+          },
+          "retouch": [],
+          "alt": "A long rectangular pool edged in pale stone coping between cushioned loungers, with a lawn and a red-brick house behind a row of slim conifers."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6957079.jpg",
+      "source": "pexels",
+      "pexelsId": 6957079,
+      "page": "https://www.pexels.com/photo/luxury-house-with-small-swimming-pool-6957079/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6957079/pexels-photo-6957079.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 7360,
+      "height": 4912,
+      "sha256": "7391006f896e9c724dd6a1e996f2381326b22c5ee017e6d634a7f1373f8418fc",
+      "generated": false,
+      "uses": [
+        {
+          "id": "svc-indoor",
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 6500,
+            "height": 4912
+          },
+          "retouch": [],
+          "alt": "An indoor pool with curved edges finished in white mosaic, beside mosaic-tiled walls and a curved glass screen."
+        }
+      ]
+    },
+    {
+      "master": "pexels-14436987.jpg",
+      "source": "pexels",
+      "pexelsId": 14436987,
+      "page": "https://www.pexels.com/photo/a-hot-tub-with-a-view-of-a-forest-and-a-mountain-range-14436987/",
+      "photographer": "Barnabas Davoti",
+      "photographerProfile": "https://www.pexels.com/@barnabas-davoti-31615494/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/14436987/pexels-photo-14436987.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 7689,
+      "height": 5129,
+      "sha256": "7a4d504a707f96cd544046a533298033efa1065b09a5498b29b24cc48f7ec6e8",
+      "generated": false,
+      "uses": [
+        {
+          "id": "svc-spa",
+          "crop": null,
+          "retouch": [],
+          "alt": "A round wooden hot tub steaming in low evening sun, on a deck above a forested valley."
+        }
+      ]
+    },
+    {
+      "master": "pexels-261124.jpg",
+      "source": "pexels",
+      "pexelsId": 261124,
+      "page": "https://www.pexels.com/photo/outside-swimming-pool-261124/",
+      "photographer": "Pixabay",
+      "photographerProfile": "https://www.pexels.com/@pixabay/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/261124/pexels-photo-261124.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 3840,
+      "height": 5775,
+      "sha256": "808f2d940ea16f5d74a9437684d36e3f7d94cea0f3c6edbe0443a450e090b203",
+      "generated": false,
+      "uses": [
+        {
+          "id": "svc-renovation",
+          "crop": {
+            "left": 0,
+            "top": 900,
+            "width": 3840,
+            "height": 4875
+          },
+          "retouch": [],
+          "alt": "The corner of a pool tiled in deep blue, with a pale stone coping, a steel handrail and a clipped hedge beyond."
+        }
+      ]
+    },
+    {
+      "master": "pexels-16155023.jpg",
+      "source": "pexels",
+      "pexelsId": 16155023,
+      "page": "https://www.pexels.com/photo/swimming-pool-wall-16155023/",
+      "photographer": "Pixasquare Studio",
+      "photographerProfile": "https://www.pexels.com/@pixasquare/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/16155023/pexels-photo-16155023.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 2605,
+      "height": 3474,
+      "sha256": "658aa829d8d3fc28a4a43f56266394338ec15a3d01d3b54ec364e21f715ec6b6",
+      "generated": false,
+      "uses": [
+        {
+          "id": "svc-plant",
+          "crop": null,
+          "retouch": [],
+          "alt": "A pool wall in white and pale green mosaic beside the white grating of an overflow channel."
+        }
+      ]
+    },
+    {
+      "master": "pexels-15185306.jpg",
+      "source": "pexels",
+      "pexelsId": 15185306,
+      "page": "https://www.pexels.com/photo/view-of-autumnal-leaves-floating-in-a-dirty-swimming-pool-15185306/",
+      "photographer": "Arthur Shuraev",
+      "photographerProfile": "https://www.pexels.com/@arthur-shuraev-67501761/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/15185306/pexels-photo-15185306.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 3600,
+      "height": 5400,
+      "sha256": "3f467e4d54b2efa2e17c8863997d78c0d6395051c61f5793e80d37f7c20838d9",
+      "generated": false,
+      "uses": [
+        {
+          "id": "svc-care",
+          "crop": null,
+          "retouch": [],
+          "alt": "Autumn leaves floating on dark, still pool water beside a curved stone edge."
+        }
+      ]
+    },
+    {
+      "master": "pexels-9899904.jpg",
+      "source": "pexels",
+      "pexelsId": 9899904,
+      "page": "https://www.pexels.com/photo/garden-pool-on-lakeshore-9899904/",
+      "photographer": "Erik Mclean",
+      "photographerProfile": "https://www.pexels.com/@introspectivedsgn/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/9899904/pexels-photo-9899904.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 5266,
+      "height": 3511,
+      "sha256": "5d827f686361f205e879a0097152679793215ca96902034c15107d0b0fd5dc77",
+      "generated": false,
+      "uses": [
+        {
+          "id": "svc-spa-care",
+          "crop": null,
+          "retouch": [],
+          "alt": "A hot tub with its cover folded back, on a stone terrace above a lake under a grey sky."
+        }
+      ]
+    },
+    {
+      "master": "pexels-8134744.jpg",
+      "source": "pexels",
+      "pexelsId": 8134744,
+      "page": "https://www.pexels.com/photo/backyard-swimming-pool-under-blue-sky-8134744/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/8134744/pexels-photo-8134744.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 6965,
+      "height": 4067,
+      "sha256": "8fd983310f8c5cac9c1dca19404a3c6e6804bce4e1eaa8c309bf74e04e225459",
+      "generated": false,
+      "uses": [
+        {
+          "id": "proj-deck",
+          "crop": null,
+          "retouch": [],
+          "alt": "A rectangular pool with a patterned tile band and corner steps, set in a dark timber deck beside a timber-clad modern house."
+        }
+      ]
+    },
+    {
+      "master": "pexels-8143684.jpg",
+      "source": "pexels",
+      "pexelsId": 8143684,
+      "page": "https://www.pexels.com/photo/luxurious-patio-in-summer-8143684/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/8143684/pexels-photo-8143684.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 7360,
+      "height": 4912,
+      "sha256": "ddc05aa10ba827e893850daef0145f70252be4b3da9123056b41e174c952cf3e",
+      "generated": false,
+      "uses": [
+        {
+          "id": "proj-pool-house",
+          "crop": null,
+          "retouch": [],
+          "alt": "A brick pool house with tall glazed doors at the end of a formal garden, with clipped box hedges in front of the pool and pine trees behind."
+        }
+      ]
+    },
+    {
+      "master": "pexels-3876378.jpg",
+      "source": "pexels",
+      "pexelsId": 3876378,
+      "page": "https://www.pexels.com/photo/modern-swimming-pool-in-room-with-glass-wall-3876378/",
+      "photographer": "Tomas Anunziata",
+      "photographerProfile": "https://www.pexels.com/@tomas-anunziata-129267/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/3876378/pexels-photo-3876378.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 2802,
+      "height": 3502,
+      "sha256": "7de8816a0d2e43cf0636162586ebc384b0d8bcea3b53ba16379d4b565c5f53ff",
+      "generated": false,
+      "uses": [
+        {
+          "id": "proj-curve",
+          "crop": null,
+          "retouch": [],
+          "alt": "A curving pool edge in green-tinted light, under the reflection of tall window frames."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6667430.jpg",
+      "source": "pexels",
+      "pexelsId": 6667430,
+      "page": "https://www.pexels.com/photo/waterfall-in-the-swimming-pool-6667430/",
+      "photographer": "Pavel Danilyuk",
+      "photographerProfile": "https://www.pexels.com/@pavel-danilyuk/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6667430/pexels-photo-6667430.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 5473,
+      "height": 3654,
+      "sha256": "ee014526f7d2a947cdafa9e38511ccd05dd4246eb9fc8ae6fb1f74e3c0af8205",
+      "generated": false,
+      "uses": [
+        {
+          "id": "proj-spout",
+          "crop": null,
+          "retouch": [],
+          "alt": "A small indoor pool with a stainless steel water spout falling from a stone-tiled wall, and a band of dark mosaic at the waterline."
+        }
+      ]
+    },
+    {
+      "master": "pexels-8974468.jpg",
+      "source": "pexels",
+      "pexelsId": 8974468,
+      "page": "https://www.pexels.com/photo/clear-water-on-the-swimming-pool-8974468/",
+      "photographer": "Jeffry Surianto",
+      "photographerProfile": "https://www.pexels.com/@andromeda99/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/8974468/pexels-photo-8974468.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 6500,
+      "height": 4333,
+      "sha256": "902b7dee9d474b52f70b88578fa4091a6f9a7065c132825d8fbcc88b06993e82",
+      "generated": false,
+      "uses": [
+        {
+          "id": "proj-steps",
+          "crop": null,
+          "retouch": [],
+          "alt": "Broad steps under clear water, tiled in pale blue mosaic with darker blue edges."
+        }
+      ]
+    },
+    {
+      "master": "pexels-9899878.jpg",
+      "source": "pexels",
+      "pexelsId": 9899878,
+      "page": "https://www.pexels.com/photo/small-garden-pool-with-view-on-lake-9899878/",
+      "photographer": "Erik Mclean",
+      "photographerProfile": "https://www.pexels.com/@introspectivedsgn/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/9899878/pexels-photo-9899878.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 3648,
+      "height": 5472,
+      "sha256": "927a26386b0a90083c42a49a515520d55c85b281aa4ab64d75fbbc7be8124032",
+      "generated": false,
+      "uses": [
+        {
+          "id": "proj-lake-tub",
+          "crop": null,
+          "retouch": [],
+          "alt": "A wood-clad hot tub with its cover raised, among pine trees above a lake."
+        }
+      ]
+    },
+    {
+      "master": "pexels-14298378.jpg",
+      "source": "pexels",
+      "pexelsId": 14298378,
+      "page": "https://www.pexels.com/photo/view-of-surrey-from-the-box-hill-14298378/",
+      "photographer": "Mohammad Abbasi",
+      "photographerProfile": "https://www.pexels.com/@usaidphotos/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/14298378/pexels-photo-14298378.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 5245,
+      "height": 2947,
+      "sha256": "f89030621a9fd83f62e15391e2759a3af42c7b23001553296746469c7128f1a3",
+      "generated": false,
+      "uses": [
+        {
+          "id": "areas",
+          "crop": null,
+          "retouch": [],
+          "alt": "Wooded hills and fields seen from above at sunset, with a dual carriageway curving through the trees."
+        }
+      ]
+    },
+    {
+      "master": "pexels-19281006.jpg",
+      "source": "pexels",
+      "pexelsId": 19281006,
+      "page": "https://www.pexels.com/photo/handrails-in-a-corner-of-a-swimming-pool-19281006/",
+      "photographer": "Mihman Duğanlı",
+      "photographerProfile": "https://www.pexels.com/@mihmanduganli/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/19281006/pexels-photo-19281006.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 2048,
+      "height": 3088,
+      "sha256": "b94364dd79e62b7fd9ce337dca4613068ad210863e1c423f16ea7f2c68a7206a",
+      "generated": false,
+      "uses": [
+        {
+          "id": "about",
+          "crop": null,
+          "retouch": [],
+          "alt": "Two steel pool handrails curving down into turquoise water at the edge of a pool."
+        }
+      ]
+    }
+  ]
+}
